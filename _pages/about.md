@@ -10,12 +10,14 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a XingQi Young Research Fellow at the Shanghai Artificial Intelligence Laboratory (Shanghai AI Lab). I received my Ph.D. from the School of Computer Science, Fudan University in 2026, where I was a member of the [Data Security and Governance (DSG) Lab](https://dsg.fudan.edu.cn/#/) under the supervision of [Prof. Weili Han](https://dsg.fudan.edu.cn/#/hwl). Before that, I received my B.Eng. in Software Engineering from Fudan University in 2021.
+I am currently a XingQi Young Research Fellow at the Shanghai Artificial Intelligence Laboratory (Shanghai AI Lab), and concurrently a postdoctoral fellow working with [Prof. Xia Hu](https://cs.rice.edu/~xh37/index.html) (Rice University). I received my Ph.D. from the School of Computer Science, Fudan University in 2026, where I was a member of the [Data Security and Governance (DSG) Lab](https://dsg.fudan.edu.cn/#/) under the supervision of [Prof. Weili Han](https://dsg.fudan.edu.cn/#/hwl). Before that, I received my B.Eng. in Software Engineering from Fudan University in 2021.
 
 My research interests primarily focus on **vulnerability detection**, **penetration testing**, and **secure multi-party computation (MPC)**, including its application in privacy-preserving machine learning. I have published papers at top venues such as IEEE S&#38;P, ACM CCS, USENIX Security, ICML and VLDB.
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🏆 Received the **ACM China Council Shanghai Chapter Doctoral Dissertation Award**.
+- *2026.12*: &nbsp;🎓 Selected for the **Shanghai Super Postdoctoral Program**.
 - *2026.04*: &nbsp;🎉 One paper accepted by **ACM CCS 2026**.
 - *2026.01*: &nbsp;🎉 One paper accepted by **VLDB 2026**.
 - *2025.10*: &nbsp;🎓 Awarded **National Scholarship 2025**.
@@ -144,6 +146,8 @@ Lushan Song, Jiaxuan Wang, Zhexuan Wang, Xinyu Tu, <strong>Guopeng Lin</strong>,
 
 
 # 🎖 Honors and Awards
+- *2026* &nbsp;🏆 **ACM China Council Shanghai Chapter Doctoral Dissertation Award**
+- *2026* &nbsp;🎓 **Shanghai Super Postdoctoral Fellow**
 - *2026* &nbsp;🌟 **Shanghai AI Laboratory XingQi Young Research Fellow Program Offer**
 - *2026* &nbsp;🌟 **Ant Star · Plan A Program Offer**
 - *2025* &nbsp;🎓 **National Scholarship**
